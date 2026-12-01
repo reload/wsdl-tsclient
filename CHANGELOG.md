@@ -2,6 +2,30 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.2](https://github.com/reload/wsdl-tsclient/compare/v3.0.1...v3.0.2) (2026-12-01)
+
+
+### Maintenance
+
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.11 ([ee11409](https://github.com/reload/wsdl-tsclient/commit/ee11409d574639358cc6f69e7b0031d2dbd6d974))
+* **deps-dev:** bump @types/node from 26.6.6 to 26.6.11 ([2430f60](https://github.com/reload/wsdl-tsclient/commit/2430f60516e3f6818064593058e8b76d7078f76e))
+* **deps-dev:** bump @typescript-eslint/eslint-plugin ([f75d43b](https://github.com/reload/wsdl-tsclient/commit/f75d43b5c83e37917d8445daf48b854274d88267))
+* **deps-dev:** bump @typescript-eslint/eslint-plugin from 8.72.1 to 8.74.0 ([ebe6f31](https://github.com/reload/wsdl-tsclient/commit/ebe6f312f66f9ebfd73a6441945c5e09c2b79b82))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([368b711](https://github.com/reload/wsdl-tsclient/commit/368b711b0cf842e4d17e16239b78ea0aa8bd444f))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([7dfe147](https://github.com/reload/wsdl-tsclient/commit/7dfe147c4bc16493fd4513fab1b8f21ba24deb45))
+* **deps-dev:** bump eslint from 10.13.0 to 10.16.0 ([3ee5b4c](https://github.com/reload/wsdl-tsclient/commit/3ee5b4c55e62ff3cc19b33d8697c0cbbf85611d4))
+* **deps-dev:** bump eslint from 10.13.0 to 10.16.0 ([e67b617](https://github.com/reload/wsdl-tsclient/commit/e67b617cca9f772b92714baa0a1e9b59099a535c))
+* **deps-dev:** bump globals from 17.13.0 to 17.14.0 ([c1822c3](https://github.com/reload/wsdl-tsclient/commit/c1822c31d72f32462b65ded13d285b1954c1bfb5))
+* **deps-dev:** bump globals from 17.13.0 to 17.14.0 ([3d5e866](https://github.com/reload/wsdl-tsclient/commit/3d5e866c42d9dacaeeef5d7119d19435a91de115))
+* **deps-dev:** bump prettier from 3.9.10 to 3.10.1 ([164676e](https://github.com/reload/wsdl-tsclient/commit/164676e896dfa63c992f69ded91704f0d5e82874))
+* **deps-dev:** bump prettier from 3.9.10 to 3.10.1 ([9561163](https://github.com/reload/wsdl-tsclient/commit/956116330de999a5d38bacb83987630efaf7076b))
+* **deps:** bump minimatch and @ts-morph/common ([bb9743d](https://github.com/reload/wsdl-tsclient/commit/bb9743d0c92f8ac02c0c27bbfc0bb5c1a555ebad))
+* **deps:** bump minimatch and @ts-morph/common ([afa2536](https://github.com/reload/wsdl-tsclient/commit/afa25365cb1c52bac85069e0080cd17836b50ed5))
+* **deps:** bump sanitize-filename from 1.6.4 to 1.6.5 ([8fef569](https://github.com/reload/wsdl-tsclient/commit/8fef569f8d1eb796c4ff5a19ad49fc6cf963dbc4))
+* **deps:** bump sanitize-filename from 1.6.4 to 1.6.5 ([90a8f74](https://github.com/reload/wsdl-tsclient/commit/90a8f7487f19027152480982634d5c239ca1b9df))
+* **deps:** bump soap from 1.14.0 to 1.14.1 ([0c51d8e](https://github.com/reload/wsdl-tsclient/commit/0c51d8eaf16b60275722929f994ed868732358eb))
+* **deps:** bump soap from 1.14.0 to 1.14.1 ([80cde04](https://github.com/reload/wsdl-tsclient/commit/80cde04f2119c25fb5b4239ce4bf8738367095f5))
+
 ## [3.0.1](https://github.com/reload/wsdl-tsclient/compare/v3.0.0...v3.0.1) (2026-11-01)
 
 
