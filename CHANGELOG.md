@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.3](https://github.com/reload/wsdl-tsclient/compare/v3.0.2...v3.0.3) (2026-12-24)
+
+
+### Maintenance
+
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.22 ([336745e](https://github.com/reload/wsdl-tsclient/commit/336745ef484139a367c6e37c68fdd09c828b080d))
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.22 ([cfbd0a0](https://github.com/reload/wsdl-tsclient/commit/cfbd0a07c0497908cc13a5fe6b94e61664f64b64))
+* **deps:** bump axios from 1.20.0 to 1.23.0 ([9bbac63](https://github.com/reload/wsdl-tsclient/commit/9bbac63128a2e3d9955baf48872443f12dff2f77))
+* **deps:** bump axios from 1.20.0 to 1.23.0 ([ca580c1](https://github.com/reload/wsdl-tsclient/commit/ca580c1bf97671e21fefe1dbe3fd1be978c9e900))
+
 ## [3.0.2](https://github.com/reload/wsdl-tsclient/compare/v3.0.1...v3.0.2) (2026-12-01)
 
 
