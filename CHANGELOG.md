@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.4](https://github.com/reload/wsdl-tsclient/compare/v3.0.3...v3.0.4) (2026-12-31)
+
+
+### Maintenance
+
+* **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3 ([69a37c8](https://github.com/reload/wsdl-tsclient/commit/69a37c84573dc7f61be660bec5b018b9a5d7a1da))
+* **deps-dev:** bump js-yaml from 4.3.2 to 4.3.3 ([b206fd3](https://github.com/reload/wsdl-tsclient/commit/b206fd39791b50ccf3f35254ad24af19b515d60e))
+* **deps-dev:** bump minimatch from 11.0.22 to 11.0.31 ([b1aa890](https://github.com/reload/wsdl-tsclient/commit/b1aa890a3a495a899930f7bf2bc9433b284cda7e))
+* **deps-dev:** bump minimatch from 11.0.22 to 11.0.31 ([41aa86a](https://github.com/reload/wsdl-tsclient/commit/41aa86ab905a81e2f62bae39c190e56de2720e57))
+
 ## [3.0.3](https://github.com/reload/wsdl-tsclient/compare/v3.0.2...v3.0.3) (2026-12-24)
 
 
