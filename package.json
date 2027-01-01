@@ -71,7 +71,7 @@
         "sanitize-filename": "^1.6.3",
         "soap": "^1.7.1",
         "supports-color": "^11.0.0",
-        "ts-morph": "^28.0.0",
+        "ts-morph": "^29.1.1",
         "yargs": "^18.0.0"
     },
     "directories": {
