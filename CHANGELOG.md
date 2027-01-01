@@ -2,6 +2,34 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.5](https://github.com/reload/wsdl-tsclient/compare/v3.0.4...v3.0.5) (2027-01-01)
+
+
+### Maintenance
+
+* **deps-dev:** bump @types/node from 26.6.11 to 26.6.12 ([7fcda3d](https://github.com/reload/wsdl-tsclient/commit/7fcda3d8568d21aa222613ca3635df739206c294))
+* **deps-dev:** bump @types/node from 26.6.11 to 26.6.12 ([b0fac23](https://github.com/reload/wsdl-tsclient/commit/b0fac235eb4f4dd88ea89262eb9406abe39c10c6))
+* **deps-dev:** bump @typescript-eslint/eslint-plugin ([1fe1f8a](https://github.com/reload/wsdl-tsclient/commit/1fe1f8aa8bc08ef30de6c723b842e980cf152ff3))
+* **deps-dev:** bump @typescript-eslint/eslint-plugin from 8.74.0 to 8.79.0 ([f777076](https://github.com/reload/wsdl-tsclient/commit/f7770767e8c864b2253edd27395885ad4fe15979))
+* **deps-dev:** bump @typescript-eslint/parser from 8.74.0 to 8.79.0 ([26d9f69](https://github.com/reload/wsdl-tsclient/commit/26d9f696efabcb7bdc7cb6b0778a482486e34438))
+* **deps-dev:** bump @typescript-eslint/parser from 8.74.0 to 8.79.0 ([4d71e1a](https://github.com/reload/wsdl-tsclient/commit/4d71e1a03e8f27aa63da1b628fa09182313e56c1))
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 ([7b08d4c](https://github.com/reload/wsdl-tsclient/commit/7b08d4c33e000712a9cb881f91e2964acb686c79))
+* **deps-dev:** bump eslint from 10.16.0 to 10.17.0 ([730cb3b](https://github.com/reload/wsdl-tsclient/commit/730cb3be4d5550a5f6290911b0f8d4c98b17f9f7))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.1 ([9ccf85e](https://github.com/reload/wsdl-tsclient/commit/9ccf85ed428455b7ef873ababd2eee0aaf2edd6d))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.1 ([e515361](https://github.com/reload/wsdl-tsclient/commit/e515361217a2c75192f50ddd6cb4985c010940f3))
+* **deps-dev:** bump prettier from 3.10.1 to 3.10.3 ([934c1ca](https://github.com/reload/wsdl-tsclient/commit/934c1ca852b2f4d1f9251d6f8ddf07c1a9ed0006))
+* **deps-dev:** bump prettier from 3.10.1 to 3.10.3 ([e9004c7](https://github.com/reload/wsdl-tsclient/commit/e9004c7bb1e33f38f0c5271c4645b12317a567f8))
+* **deps-dev:** bump tsx from 4.23.15 to 4.23.17 ([7b3cd1a](https://github.com/reload/wsdl-tsclient/commit/7b3cd1a099abd17b8fe54c72481378b304bbac5b))
+* **deps-dev:** bump tsx from 4.23.15 to 4.23.17 ([e9b1d2e](https://github.com/reload/wsdl-tsclient/commit/e9b1d2ec5b650e80e80c09269ef148bdf498da14))
+* **deps:** bump camelcase from 10.0.0 to 10.0.1 ([2f4298b](https://github.com/reload/wsdl-tsclient/commit/2f4298bad8d1fe6b7f15efcd51818b3f3021d76f))
+* **deps:** bump camelcase from 10.0.0 to 10.0.1 ([92db815](https://github.com/reload/wsdl-tsclient/commit/92db815ddfad3b47eb42da1a8228bbbd5e573025))
+* **deps:** bump soap from 1.14.1 to 1.16.0 ([edd6bc1](https://github.com/reload/wsdl-tsclient/commit/edd6bc113cf6ee556f9d71118836d6af9b1e8de6))
+* **deps:** bump soap from 1.14.1 to 1.16.0 ([9952516](https://github.com/reload/wsdl-tsclient/commit/995251645a8d1e4c2ca47a4354890ae5a8517b52))
+* **deps:** bump ts-morph from 28.0.0 to 29.1.1 ([8b7ee2f](https://github.com/reload/wsdl-tsclient/commit/8b7ee2fdf65efcccee5c4fa3f7c898742b0dbe52))
+* **deps:** bump ts-morph from 28.0.0 to 29.1.1 ([3f1e084](https://github.com/reload/wsdl-tsclient/commit/3f1e08411ea0d3abf6798b18371c197a64e33620))
+* **deps:** bump yargs from 18.2.0 to 18.2.1 ([93bac54](https://github.com/reload/wsdl-tsclient/commit/93bac54f612e528d1e1ae4680d2a4e7d8eef63a8))
+* **deps:** bump yargs from 18.2.0 to 18.2.1 ([84b0e49](https://github.com/reload/wsdl-tsclient/commit/84b0e499149b68a1633e710feaa70e040ac99d92))
+
 ## [3.0.4](https://github.com/reload/wsdl-tsclient/compare/v3.0.3...v3.0.4) (2026-12-31)
 
 
